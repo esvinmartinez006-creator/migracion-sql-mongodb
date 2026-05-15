@@ -1,0 +1,139 @@
+[
+    {
+        "id_cliente": 1,
+        "nombre": "andrea",
+        "dpi": "12345432",
+        "direccion": "zona9",
+        "telefono": "12435678",
+        "correo": "andrea@gmail.com",
+        "estado": "Activo",
+        "cuentas": [],
+        "prestamos": []
+    },
+    {
+        "id_cliente": 2,
+        "nombre": "Ana",
+        "dpi": "12345432",
+        "direccion": "zona9",
+        "telefono": "12435678",
+        "correo": "ana@gmail.com",
+        "estado": "Activo",
+        "cuentas": [],
+        "prestamos": []
+    },
+    {
+        "id_cliente": 3,
+        "nombre": "sol",
+        "dpi": "12334564",
+        "direccion": "zona 8",
+        "telefono": "22997654",
+        "correo": "sol@gmail.com",
+        "estado": "Activo",
+        "cuentas": [],
+        "prestamos": []
+    },
+    {
+        "id_cliente": 4,
+        "nombre": "sol",
+        "dpi": "12334564",
+        "direccion": "zona 8",
+        "telefono": "22997654",
+        "correo": "sol@gmail.com",
+        "estado": "Inactivo",
+        "cuentas": [],
+        "prestamos": []
+    },
+    {
+        "id_cliente": 5,
+        "nombre": "sol",
+        "dpi": "12334564",
+        "direccion": "zona 8",
+        "telefono": "22997654",
+        "correo": "sol@gmail.com",
+        "estado": "Inactivo",
+        "cuentas": [],
+        "prestamos": []
+    },
+    {
+        "id_cliente": 6,
+        "nombre": "angel",
+        "dpi": "65473823746",
+        "direccion": "huehuetenango",
+        "telefono": "32456754",
+        "correo": "angel@gmail.com",
+        "estado": "Activo",
+        "cuentas": [],
+        "prestamos": []
+    },
+    {
+        "id_cliente": 7,
+        "nombre": "Jhónatan",
+        "dpi": "1478523691234",
+        "direccion": "huehuetenango",
+        "telefono": "54698725",
+        "correo": "jony2024@gmail.com",
+        "estado": "Inactivo",
+        "cuentas": [
+            {
+                "id_cuenta": 1,
+                "id_tipo_cuenta": 1,
+                "saldo": 2000.0,
+                "fecha_apertura": "2026-03-26"
+            },
+            {
+                "id_cuenta": 2,
+                "id_tipo_cuenta": 2,
+                "saldo": 3000.0,
+                "fecha_apertura": "2026-03-26"
+            },
+            {
+                "id_cuenta": 3,
+                "id_tipo_cuenta": 2,
+                "saldo": 1000.0,
+                "fecha_apertura": "2026-03-27"
+            }
+        ],
+        "prestamos": [
+            {
+                "id_prestamo": 1,
+                "id_tipo_prestamo": 1,
+                "monto": 13000.0,
+                "interes": 10.0,
+                "plazo": 14,
+                "saldo": 9800.0,
+                "pagos": [
+                    {
+                        "id_pago": 1,
+                        "fecha_pago": "2026-03-27",
+                        "monto": 1200.0
+                    },
+                    {
+                        "id_pago": 2,
+                        "fecha_pago": "2026-03-27",
+                        "monto": 1000.0
+                    },
+                    {
+                        "id_pago": 4,
+                        "fecha_pago": "2026-03-27",
+                        "monto": 1000.0
+                    }
+                ]
+            },
+            {
+                "id_prestamo": 2,
+                "id_tipo_prestamo": 2,
+                "monto": 140000.0,
+                "interes": 10.0,
+                "plazo": 15,
+                "saldo": 138000.0,
+                "pagos": [
+                    {
+                        "id_pago": 3,
+                        "fecha_pago": "2026-03-27",
+                        "monto": 2000.0
+                    }
+                ]
+            }
+        ]
+    }
+]
